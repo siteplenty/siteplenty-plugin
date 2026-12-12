@@ -1,0 +1,15 @@
+{
+  "name": "siteplenty-plugin",
+  "owner": {
+    "name": "SitePlenty",
+    "url": "https://siteplenty.com"
+  },
+  "plugins": [
+    {
+      "name": "siteplenty",
+      "source": "./",
+      "description": "Build complete websites by chat, set up for Google and AI search."
+    }
+  ],
+  "description": "SitePlenty's plugin for building websites by chat."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "siteplenty",
+  "version": "1.0.0",
+  "description": "Build complete websites by chat: write every page, add photos and a blog, preview drafts, and publish when you approve. Every page is set up for Google and AI search.",
+  "author": {
+    "name": "SitePlenty",
+    "url": "https://siteplenty.com"
+  },
+  "homepage": "https://siteplenty.com",
+  "repository": "https://github.com/Parallel-AI-Labs/siteplenty-plugin",
+  "license": "MIT",
+  "keywords": [
+    "website-builder",
+    "websites",
+    "seo",
+    "blog",
+    "small-business",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://siteplenty.com/privacy"
+}

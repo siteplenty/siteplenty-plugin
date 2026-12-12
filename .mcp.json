@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "siteplenty": { "type": "http", "url": "https://app.siteplenty.com/api/v0/mcp/tools" }
+  }
+}
