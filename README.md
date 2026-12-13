@@ -10,14 +10,14 @@ Build complete websites by chat: the assistant writes every page, adds photos an
 **Claude Code**
 
 ```
-/plugin marketplace add Parallel-AI-Labs/siteplenty-plugin
+/plugin marketplace add siteplenty/siteplenty-plugin
 /plugin install siteplenty@siteplenty-plugin
 ```
 
 **Gemini CLI**
 
 ```
-gemini extensions install https://github.com/Parallel-AI-Labs/siteplenty-plugin
+gemini extensions install https://github.com/siteplenty/siteplenty-plugin
 ```
 
 **Claude.ai / Desktop / Grok (grok.com):** add a custom connector with this URL:
