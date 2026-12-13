@@ -1,0 +1,11 @@
+{
+  "name": "siteplenty",
+  "version": "1.0.0",
+  "description": "Build complete websites by chat: write every page, add photos and a blog, preview drafts, and publish when you approve. Every page is set up for Google and AI search.",
+  "mcpServers": {
+    "siteplenty": {
+      "httpUrl": "https://app.siteplenty.com/api/v0/mcp/tools"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
