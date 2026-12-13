@@ -17,7 +17,9 @@ internet; the assistant asks you before it publishes.
 
 In short, the server's tools can publish (websites and entries), delete
 (pages, files and entries) and change access (leave a company or transfer its
-ownership). They do not send email or messages and do not make payments.
+ownership). Connecting a custom domain uses one of the account's domain
+connection slots; extra slots are a paid add-on that you buy in the SitePlenty
+app, not through these tools.
 
 ## Install
 
