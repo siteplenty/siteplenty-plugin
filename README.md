@@ -5,6 +5,16 @@ Connects Claude (Claude.ai, Claude Desktop, Claude Code, Cowork) and Grok Build 
 
 Build complete websites by chat: the assistant writes every page, adds photos and a blog, shows you a preview of each draft and publishes when you approve. Every page is set up for Google and AI search.
 
+## What the tools can do
+
+The tools read and change your SitePlenty account. They can create websites,
+write, edit and delete pages, files and blog or collection entries, upload
+images, preview drafts, publish a website to the web and unpublish entries,
+merge draft branches into the live site, connect a custom domain and change
+its DNS records, update your company settings, leave a company and transfer
+company ownership to another member. Publishing makes pages public on the
+internet; the assistant asks you before it publishes.
+
 ## Install
 
 **Claude Code**
